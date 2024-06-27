@@ -1,14 +1,14 @@
 ### Halo! Saya Ray 👋
 Bukan Developer, hanya seorang desainer grafis.                                                               
-[Kunjungi web saya disini](https://ntsr.site)
+[Kunjungi web saya disini](https://vuelabs.id)
 
-![cover](covermini.png)
+[![Cover](covermini.png)](https://github.com/natsutamura)
 
 Aplikasi yang saya gunakan:
+ - Adobe Illustrator
  - Adobe Photoshop
  - Figma
- - Illustrator (masih belajar 😁)
- - Adobe XD (masih belajar juga 😆)
+ - Adobe XD
 
  ![natsutamura's Stats](https://github-readme-stats.vercel.app/api?username=natsutamura&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
  ![natsutamura's Streak](https://github-readme-streak-stats.herokuapp.com/?user=natsutamura&theme=tokyonight&hide_border=true)
