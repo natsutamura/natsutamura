@@ -1,43 +1,73 @@
+<!--
+  Personal README — Natsu Tamura (natsutamura)
+  Widget statistik memakai github-profile-summary-cards karena
+  instance publik github-readme-stats sedang 503.
+-->
+
 <p align="center">
   <a href="https://github.com/natsutamura">
-    <img src="covermini.png" alt="Ray — Vuelabs" width="100%" />
+    <img src="covermini.png" alt="Natsu Tamura — github.com/natsutamura" width="90%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://natsutamura.my.id">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=16&amp;pause=1600&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Desainer+grafis+di+Vuelabs.;Rust+%C2%B7+Python+%C2%B7+TypeScript" alt="Desainer grafis di Vuelabs — Rust, Python, TypeScript" />
   </a>
 </p>
 
 ## Halo, saya Ray 👋
 
-Bukan developer — hanya seorang desainer grafis yang kebetulan nggak bisa berhenti ngoding.
-Sehari-hari menggarap antarmuka dan identitas visual di Vuelabs,
-sisanya dipakai ngoprek Rust, Python, dan hal-hal kecil yang bikin dua komputer ngobrol sendiri.
+Bukan developer — hanya seorang desainer grafis yang suka vibe coding & Linux.
+Saya menggunakan **OpenCode** & **CommandeCode** dipakai buat ngoprek Rust, Python, dan hal-hal kecil lain.
 
-Sedang membangun **[Dekat](https://github.com/natsutamura/dekat)** — chat P2P untuk jaringan lokal.
+`📍 Madiun, Indonesia` `🎨 UI/UX & Brand` `🛠 Rust · Python · TypeScript`
+
+> **Saat ini** — menyempurnakan **[Dekat](https://github.com/natsutamura/dekat)** dan menjaga **[lofi-bot](https://github.com/natsutamura/lofi-bot)** tetap siaran. Sisanya eksperimen kecil yang belum tentu jadi repo.
 
 ---
 
-### Yang saya bangun
+## Proyek baru-baru ini
 
-| Proyek | Apa itu | Stack |
+| Proyek | Deskripsi | Stack |
 | :--- | :--- | :--- |
-| **[Dekat](https://github.com/natsutamura/dekat)** | Chat & kirim file gaya iMessage lewat LAN, tanpa server | Rust · Tauri |
-| **[lofi-bot](https://github.com/natsutamura/lofi-bot)** | Radio lo-fi 24/7 di voice channel Discord | Python · ffmpeg |
-| **[natsu-linktree](https://github.com/natsutamura/natsu-linktree)** | Halaman link-in-bio, tanpa branding pihak ketiga | HTML |
+| **[Dekat](https://github.com/natsutamura/dekat)** | Chat & kirim file lewat LAN — tanpa server, tanpa akun. Jalan di Windows dan Linux. | `Rust` `Tauri` |
+| **[lofi-bot](https://github.com/natsutamura/lofi-bot)** | Radio lo-fi 24/7 di voice channel Discord. Self-healing, sadar DAVE/E2EE, dan hidup di systemd. | `Python` `ffmpeg` |
 
-### Perangkat kerja
+---
 
-**Desain** · Illustrator · Photoshop · Figma · Adobe XD
+## Aplikasi Desain & Stack
 
-**Kode** · Rust · Python · TypeScript · Linux
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ai,ps,pr,figma,rust,python,ts,html,css,linux&amp;perline=10" alt="Adobe Illustrator, Adobe Photoshop, Adobe Premiere Pro, Figma, Rust, Python, TypeScript, HTML, CSS, Linux" />
+</p>
 
-### Statistik
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=natsutamura&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="statistik GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=natsutamura&layout=compact&hide_border=true&theme=tokyonight" alt="bahasa" />
+<p align="center">
+  <sub>Desain di Figma, Adobe & ArtCraft · Ngoding di Rust, Python, TypeScript · OS pakai CachyOS Arch Linux</sub>
 </p>
 
 ---
 
-<p>
-  <a href="https://natsutamura.my.id">natsutamura.my.id</a> ·
-  <a href="https://github.com/natsutamura?tab=repositories">semua repo</a>
+## Statistik
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=natsutamura&amp;theme=tokyonight" alt="Ringkasan profil GitHub: kontribusi, repositori, dan bahasa" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=natsutamura&amp;theme=tokyonight" alt="Bahasa per repositori" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=natsutamura&amp;theme=tokyonight" alt="Bahasa dengan commit terbanyak" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://natsutamura.my.id"><img src="https://img.shields.io/badge/Website-natsutamura.my.id-58A6FF?style=flat-square&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Website" /></a>
+  <a href="https://instagram.com/natsutamura"><img src="https://img.shields.io/badge/Instagram-@natsutamura-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+  <a href="https://github.com/natsutamura?tab=repositories"><img src="https://img.shields.io/badge/Semua_repo-GitHub-1F2023?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Semua repositori" /></a>
+</p>
+
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=natsutamura&amp;color=58a6ff&amp;style=flat-square" alt="Jumlah kunjungan profil" />
 </p>
