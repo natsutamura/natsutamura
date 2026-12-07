@@ -23,7 +23,7 @@ Saya menggunakan **OpenCode** & **CommandeCode** dipakai buat ngoprek Rust, Pyth
 
 `📍 Madiun, Indonesia` `🎨 UI/UX & Brand` `🛠 Rust · Python · TypeScript`
 
-> **Saat ini** — menyempurnakan **[Dekat](https://github.com/natsutamura/dekat)** dan menjaga **[lofi-bot](https://github.com/natsutamura/lofi-bot)** tetap siaran. Sisanya eksperimen kecil yang belum tentu jadi repo.
+> **Saat ini** — menyempurnakan **[Dekat](https://github.com/natsutamura/dekat)** dan menjaga **[lofi-bot](https://github.com/natsutamura/lofi-bot)** tetap menyiarkan radio lofi. Sisanya eksperimen kecil yang belum tentu jadi repo.
 
 ---
 
@@ -64,7 +64,7 @@ Saya menggunakan **OpenCode** & **CommandeCode** dipakai buat ngoprek Rust, Pyth
 <p align="center">
   <a href="https://natsutamura.my.id"><img src="https://img.shields.io/badge/Website-natsutamura.my.id-58A6FF?style=flat-square&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Website" /></a>
   <a href="https://instagram.com/natsutamura"><img src="https://img.shields.io/badge/Instagram-@natsutamura-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-  <a href="https://github.com/natsutamura?tab=repositories"><img src="https://img.shields.io/badge/Semua_repo-GitHub-1F2023?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Semua repositori" /></a>
+  <a href="https://github.com/natsutamura?tab=repositories"><img src="https://img.shields.io/badge/Semua_repo-GitHub-1F2023?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Github Repository" /></a>
 </p>
 
 
